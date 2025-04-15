@@ -4,13 +4,13 @@ This page is an introduction to the byte code generation library "Cafebabe". Rat
 
 Other pages of interest are:
 
-* a description of the available [abstract bytecodes](https://github.com/psuter/cafebabe/wiki/AbstractBytecodes) in Cafebabe
-* [full examples](https://github.com/psuter/cafebabe/wiki/FullExamples) of class generation
-* [history](https://github.com/psuter/cafebabe/wiki/History) of changes (incomplete)
+* a description of the available [abstract bytecodes](https://github.com/epfl-lara/cafebabe/wiki/AbstractBytecodes) in Cafebabe
+* [full examples](https://github.com/epfl-lara/cafebabe/wiki/FullExamples) of class generation
+* [history](https://github.com/epfl-lara/cafebabe/wiki/History) of changes (incomplete)
 
 ## Building 
 ```bash
-git clone git://github.com/psuter/cafebabe.git
+git clone git://github.com/epfl-lara/cafebabe.git
 cd cafebabe
 sbt package
 ```
@@ -127,7 +127,7 @@ Java byte codes are written using exactly [the names used in the JVM specificati
 
 Additionally to "standard" Java byte codes, Cafebabe defines some "abstract" byte codes which are really just here for convenience purposes (most often to avoid having to explicitly deal with constant pool entries or to handle labels and jumps automatically). The convention is that they are capitalized using [CamelCase](http://en.wikipedia.org/wiki/CamelCase) to differentiate them from standard byte codes.
 
-You can find a list of the available abstract byte codes [here](https://github.com/psuter/cafebabe/wiki/AbstractBytecodes).
+You can find a list of the available abstract byte codes [here](https://github.com/epfl-lara/cafebabe/wiki/AbstractBytecodes).
 
 ### Getting slots for local variables
 
@@ -139,7 +139,7 @@ Note that all slots should be acquire through this method, as this is the only w
 
 ### Getting fresh label names
 
-To get fresh label names for flow-control [abstract bytecodes](https://github.com/psuter/cafebabe/wiki/AbstractBytecodes), the following helper is available:
+To get fresh label names for flow-control [abstract bytecodes](https://github.com/epfl-lara/cafebabe/wiki/AbstractBytecodes), the following helper is available:
 
     ch.getFreshLabel("afterloop")
 
